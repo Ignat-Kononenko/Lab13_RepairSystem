@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="165b3cd0-f095-4470-a65b-6758f1d120ca">
+  <producedTypes>
+    <objectType typeId="b523ab13-f690-42cb-91d3-c63c79c00be5" valueTypeId="dae6ba79-9b9f-49e4-8f92-87df1a364fc1"/>
+    <refType typeId="a75b8c78-0481-4e4c-8ed2-96c3a2edfe80" valueTypeId="25e1687f-5d8d-4ebc-8022-4da36872c6f6"/>
+    <selectionType typeId="4d855cb5-cf72-4ff5-88a3-6a0fcb8ad1da" valueTypeId="c537be0b-3ee2-4d59-a687-ecd931d0bd07"/>
+    <listType typeId="190be367-1a93-48e9-a146-61de608bc255" valueTypeId="5f83b6c6-7824-4629-8a72-d0d09fb78ece"/>
+    <managerType typeId="8a0ec525-df9d-4391-8c2e-a9812d6eb152" valueTypeId="fd6204c4-da6f-455e-b671-e6faf61b2c74"/>
+  </producedTypes>
+  <name>Оборудование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оборудование</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Оборудование.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Оборудование.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
