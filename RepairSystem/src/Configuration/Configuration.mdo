@@ -12,6 +12,7 @@
   <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="85dde0e3-5d46-443c-acb5-251f59521be8"/>
   <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="8680f62f-eb1f-404c-97f4-21fa03a09180"/>
   <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="f3fb921b-3ed1-425b-8117-e0c021d3d2a8"/>
+  <version>1.1</version>
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
