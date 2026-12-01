@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34d1ab80-e8e9-4337-a956-a0965e8a94f3">
+  <producedTypes>
+    <selectionType typeId="2808f2a7-11de-4a1a-967b-7592fb929e9b" valueTypeId="c44a219a-829f-4ddc-ac6f-8734d6aead7d"/>
+    <listType typeId="a0eaafaf-34b6-4ca7-a31b-3283f8aa6341" valueTypeId="2b6458ab-06f3-4008-aab6-de4fa7ed91eb"/>
+    <managerType typeId="5fe79e9b-fa8d-4c16-ab64-2f29a665a9db" valueTypeId="8ddbd84b-01b8-46d8-84ca-e73fe06eade9"/>
+    <recordSetType typeId="cf4d1b5e-6892-4d38-8eff-2b2190fd6146" valueTypeId="3961bc4d-1a35-4378-bb24-e674fb1a89b5"/>
+    <recordKeyType typeId="b62b24e8-4cbd-489f-a053-a7331f6c5b9a" valueTypeId="d8648d98-a1ca-4690-a9d7-7a15bd86d3f8"/>
+    <recordType typeId="219a7804-db05-4cc2-a980-2370b5ecc655" valueTypeId="fade9bfb-c90e-44fe-a59f-4cfe3417776f"/>
+    <recordManagerType typeId="0730d7a7-e5f6-46de-b70b-ce8f178bef03" valueTypeId="59b7f9ca-91f7-45aa-93c9-a3298962c382"/>
+  </producedTypes>
+  <name>ВремяВыполненияЗаявок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Время выполнения заявок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="c7dfe083-aa15-46d1-96c7-bef541a42d81">
+    <name>ДатаНачалаРемонта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала ремонта</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="0b75351e-5ab4-4428-aef8-3c6dbfe4d5e4">
+    <name>ДатаОкончанияРемонта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата окончания ремонта</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="0a3d6d93-d9ef-483c-b4cc-1d97a0b130bb">
+    <name>Заявка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявка</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаявкаНаРемонт</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
