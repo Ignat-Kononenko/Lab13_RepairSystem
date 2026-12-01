@@ -38,4 +38,9 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <catalogs>Catalog.ВидыНеисправностей</catalogs>
+  <catalogs>Catalog.Оборудование</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <reports>Report.ЗагруженностьРемонтнойСлужбы</reports>
+  <reports>Report.РейтингНеисправностей</reports>
 </mdclass:Configuration>
