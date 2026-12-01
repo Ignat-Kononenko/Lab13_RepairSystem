@@ -46,4 +46,5 @@
   <reports>Report.ЗагруженностьРемонтнойСлужбы</reports>
   <reports>Report.РейтингНеисправностей</reports>
   <informationRegisters>InformationRegister.ВремяВыполненияЗаявок</informationRegisters>
+  <informationRegisters>InformationRegister.ИсторияСтатусовЗаявок</informationRegisters>
 </mdclass:Configuration>
