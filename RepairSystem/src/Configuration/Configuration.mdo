@@ -38,4 +38,6 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <reports>Report.ЗагруженностьРемонтнойСлужбы</reports>
+  <reports>Report.РейтингНеисправностей</reports>
 </mdclass:Configuration>
