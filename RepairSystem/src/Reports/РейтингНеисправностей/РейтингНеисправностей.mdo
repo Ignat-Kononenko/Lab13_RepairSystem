@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="962aed62-d46a-41ca-acff-63b770451018">
+  <producedTypes>
+    <objectType typeId="d58e1760-4d70-4e45-b809-766d76af4f6b" valueTypeId="0683665b-45b8-4dc6-a253-8764d6c1836f"/>
+    <managerType typeId="40f256ee-ee8d-4697-94e9-886b56836732" valueTypeId="bd07b4ce-f5fe-4022-9204-bfc87218c7ed"/>
+  </producedTypes>
+  <name>РейтингНеисправностей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рейтинг неисправностей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

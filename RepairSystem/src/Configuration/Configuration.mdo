@@ -38,7 +38,12 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <catalogs>Catalog.ВидыНеисправностей</catalogs>
+  <catalogs>Catalog.Оборудование</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
   <documents>Document.ЗаявкаНаРемонт</documents>
   <enums>Enum.СтатусыЗаявок</enums>
+  <reports>Report.ЗагруженностьРемонтнойСлужбы</reports>
+  <reports>Report.РейтингНеисправностей</reports>
   <informationRegisters>InformationRegister.ВремяВыполненияЗаявок</informationRegisters>
 </mdclass:Configuration>
